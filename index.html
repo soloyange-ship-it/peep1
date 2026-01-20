@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Чат-бот для ученика 6 класса</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div>
+          <h1>Чат-бот помощник</h1>
+          <p>Дружелюбный ИИ-наставник для учеников 6 класса.</p>
+        </div>
+        <button id="copyPrompt" class="ghost-button">Скопировать настройки</button>
+      </header>
+
+      <main class="main">
+        <section class="prompt-panel">
+          <h2>Настройки ассистента</h2>
+          <p class="hint">Используйте этот текст как системную инструкцию для модели.</p>
+          <pre id="promptText" class="prompt-box"></pre>
+        </section>
+
+        <section class="chat-panel">
+          <div id="chat" class="chat"></div>
+          <form id="chatForm" class="chat-form">
+            <input
+              id="chatInput"
+              type="text"
+              placeholder="Напишите сообщение..."
+              autocomplete="off"
+              required
+            />
+            <button type="submit">Отправить</button>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
