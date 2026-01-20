@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Чат-бот как ChatGPT</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="logo">GPT</span>
+          <div>
+            <h1>Чат-бот</h1>
+            <p>Интерфейс в стиле ChatGPT.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>API ключ</h2>
+          <p>Ключ сохраняется только в браузере.</p>
+          <label class="field">
+            <span>OpenAI API Key</span>
+            <input id="apiKeyInput" type="password" placeholder="sk-..." autocomplete="off" />
+          </label>
+          <button id="saveKey" class="primary">Сохранить ключ</button>
+          <p id="keyStatus" class="status">Ключ не задан.</p>
+        </div>
+
+        <div class="card">
+          <h2>Системная инструкция</h2>
+          <p>Будет отправляться как system-сообщение.</p>
+          <pre id="promptText" class="prompt-box"></pre>
+          <button id="copyPrompt" class="ghost">Скопировать инструкцию</button>
+        </div>
+      </aside>
+
+      <main class="chat-area">
+        <header class="chat-header">
+          <div>
+            <h2>Диалог</h2>
+            <p>Настройка под формат общения с учеником 6 класса.</p>
+          </div>
+        </header>
+
+        <section id="chat" class="chat"></section>
+
+        <form id="chatForm" class="chat-form">
+          <input
+            id="chatInput"
+            type="text"
+            placeholder="Напишите сообщение..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit" class="primary">Отправить</button>
+        </form>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
